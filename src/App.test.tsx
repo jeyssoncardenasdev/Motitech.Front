@@ -47,9 +47,13 @@ describe("Motitech", () => {
     const user = userEvent.setup();
     renderAt("/");
     await user.click(screen.getByRole("link", { name: "Projects" }));
-    expect(await screen.findByRole("heading", { name: "Airline technology platforms" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Mortgage loan origination" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Insurance products and operations" })).toBeInTheDocument();
+    // Home lists the same project titles, so wait for the /works page heading before checking them.
+    expect(
+      await screen.findByRole("heading", { level: 1, name: "Domains I have worked in the most" }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "Airline technology platforms" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "Mortgage loan origination" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "Insurance products and operations" })).toBeInTheDocument();
   });
 
   it("moves the services carousel", async () => {
