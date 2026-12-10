@@ -339,8 +339,9 @@ export const en: Messages = {
         date: "Jan 2024 — Present",
         location: "Remote",
         details: [
-          "Development and maintenance on .NET and Azure.",
-          "Implementation of scalable architectures in the cloud.",
+          "Backend .NET for an AI-powered platform (Azure OpenAI) that handles vehicle claim filing and tracking over WhatsApp for an insurer in the Dominican Republic.",
+          "WhatsApp integration through Azure API Management and Service Bus, document and photo validation with Azure AI Foundry and Document Intelligence, and integration with the insurer's policy and claims services.",
+          "Clean Architecture and DDD on .NET 10, 1,690+ unit tests with at least 80% coverage, and quality tracked in SonarCloud.",
         ],
       },
       {
