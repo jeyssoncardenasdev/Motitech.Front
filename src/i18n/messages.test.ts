@@ -22,7 +22,7 @@ describe("translations", () => {
   });
 
   it("lists the same project ids in both languages", () => {
-    expect(en.projects.items.map((item) => item.id)).toEqual(["airlines", "mortgage", "insurance"]);
+    expect(en.projects.items.map((item) => item.id)).toEqual(["claims-ai", "airlines", "mortgage", "insurance"]);
     expect(es.projects.items.map((item) => item.id)).toEqual(en.projects.items.map((item) => item.id));
   });
 

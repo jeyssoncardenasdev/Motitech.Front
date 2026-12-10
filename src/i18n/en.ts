@@ -216,6 +216,19 @@ export const en: Messages = {
     stackLabel: "Technologies",
     items: [
       {
+        id: "claims-ai",
+        sector: "Insurance · AI",
+        title: "AI-powered vehicle claims platform",
+        summary:
+          "AI assistant that handles vehicle claim filing and tracking over WhatsApp for an insurer: customers chat in natural language while the platform validates their details, photos, and documents.",
+        highlights: [
+          "Conversational flow on Azure OpenAI that understands customer intent and asks for clarification when needed.",
+          "Document and vehicle photo validation with Azure AI Foundry and Document Intelligence.",
+          "Integration with WhatsApp and the insurer's policy and claims services, with handoff to a human agent when a case needs it.",
+        ],
+        stack: [".NET 10", "Azure OpenAI", "Azure AI Foundry", "Service Bus", "API Management", "SQL Server"],
+      },
+      {
         id: "airlines",
         sector: "Airlines",
         title: "Airline technology platforms",

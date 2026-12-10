@@ -13,7 +13,7 @@ const Projects = () => {
           title={messages.projects.title}
           intro={messages.projects.intro}
         />
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {messages.projects.items.map((project) => (
             <article key={project.id} className="flex flex-col bg-raised p-6">
               <p className="mb-2 text-sm uppercase tracking-[0.16em] text-faint">{project.sector}</p>

@@ -216,6 +216,19 @@ export const es: Messages = {
     stackLabel: "Tecnologías",
     items: [
       {
+        id: "claims-ai",
+        sector: "Seguros · IA",
+        title: "Plataforma inteligente de reclamaciones de vehículos",
+        summary:
+          "Asistente con IA que atiende por WhatsApp la apertura y consulta de reclamaciones de vehículos de una aseguradora: el cliente conversa en lenguaje natural y la plataforma valida su información, sus fotos y sus documentos.",
+        highlights: [
+          "Flujo conversacional con Azure OpenAI que entiende la intención del cliente y pide aclaración cuando hace falta.",
+          "Validación de documentos y fotos del vehículo con Azure AI Foundry y Document Intelligence.",
+          "Integración con WhatsApp y los servicios de pólizas y reclamaciones, con paso a un asesor humano cuando el caso lo requiere.",
+        ],
+        stack: [".NET 10", "Azure OpenAI", "Azure AI Foundry", "Service Bus", "API Management", "SQL Server"],
+      },
+      {
         id: "airlines",
         sector: "Aerolíneas",
         title: "Plataformas tecnológicas para aerolíneas",
